@@ -9,19 +9,19 @@
 
 ---
 
-### 👨‍💻 About Me
+###  About Me
 
-- 🎓 High school student interested in **computer science, software development, and technology**
-- 📱 Currently building a **student social/study platform** with Flutter and Firebase
-- 🎮 Interested in **game development with Unity**
-- 🌱 Currently learning **Dart, Flutter, Firebase, APIs, and full-stack application development**
-- 🚀 Interested in building software that solves real problems for students
-- 💡 Currently working toward deploying my first app for real users
-- ⚡ Fun fact: I like experimenting with both software and technology outside of school
+-  High school student interested in **computer science, software development, and technology**
+- Currently building a **student social/study platform** with Flutter and Firebase
+-  Interested in **game development with Unity**
+-  Currently learning **Dart, Flutter, Firebase, APIs, and full-stack application development**
+-  Interested in building software that solves real problems for students
+-  Currently working toward deploying my first app for real users
+-  Fun fact: I like experimenting with both software and technology outside of school
 
 ---
 
-### 🛠️ Languages & Tools
+### Languages & Tools
 
 #### Currently Learning / Building With
 
@@ -39,9 +39,9 @@
 
 ---
 
-### 🚀 Featured Projects
+###  Featured Projects
 
-#### 📚 Student Social Network
+####  Student Social Network
 
 A Flutter application designed to help students find classmates, form study groups, and collaborate academically.
 
@@ -51,7 +51,7 @@ A Flutter application designed to help students find classmates, form study grou
 
 ---
 
-#### 🎮 Unity Projects
+####  Unity Projects
 
 A collection of games and experiments built while learning Unity and C#.
 
@@ -59,22 +59,22 @@ A collection of games and experiments built while learning Unity and C#.
 
 ---
 
-### 📈 What I'm Working Toward
+###  What I'm Working Toward
 
 My current goal is to go from building small projects to creating and deploying **real software used by real people**.
 
 I'm particularly interested in:
 
-- 📱 Mobile application development
-- 🤖 AI-powered applications
-- 🌐 APIs and backend development
-- ☁️ Firebase and cloud services
-- 🎮 Game development
-- 💻 Software engineering
+- Mobile application development
+-  AI-powered applications
+-  APIs and backend development
+-  Firebase and cloud services
+-  Game development
+-  Software engineering
 
 ---
 
-### 📊 GitHub Analytics
+###  GitHub Analytics
 
 <p align="left">
   <a href="https://github.com/thedisage">
